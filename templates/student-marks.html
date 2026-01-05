@@ -1,0 +1,67 @@
+{% extends 'base.html' %}
+
+{% block body %}
+
+<div class="container">
+  <h2>Input Student Marks</h2>
+  <div class="row">
+    <div class="col-md-6">
+    <form class="form-horizontal" action="" method="POST">
+        {% csrf_token %}
+
+        <div class="form-group">
+            <label class="control-label col-sm-4" for="email">Student Name:</label>
+            <div class="col-sm-8">
+                <input type="text" class="form-control" id="name" placeholder="Enter Name" name="name">
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label class="control-label col-sm-4" for="email">Student Roll:</label>
+            <div class="col-sm-8">
+                <input type="text" class="form-control" id="roll" placeholder="Enter Roll" name="roll">
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label class="control-label col-sm-4" for="pwd">English Mark:</label>
+            <div class="col-sm-8">          
+                <input type="text" class="form-control" id="english" placeholder="Enter English Mark" name="english">
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label class="control-label col-sm-4" for="pwd">Bangla Mark:</label>
+            <div class="col-sm-8">          
+                <input type="text" class="form-control" id="bangla" placeholder="Enter Bangla Mark" name="bangla">
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label class="control-label col-sm-4" for="pwd">Coumputer Mark:</label>
+            <div class="col-sm-8">          
+                <input type="text" class="form-control" id="computer" placeholder="Enter Computer Mark" name="computer">
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label class="control-label col-sm-4" for="pwd">Python Mark:</label>
+            <div class="col-sm-8">          
+                <input type="text" class="form-control" id="python" placeholder="Enter Python Mark" name="python">
+            </div>
+        </div>
+
+        <div class="form-group">        
+            <div class="col-sm-offset-2 col-sm-8">
+                <button type="submit" class="btn btn-default">Submit</button>
+            </div>
+        </div>
+
+    </form>
+    </div>
+   </div>
+</div>
+
+
+
+{% endblock body %}
